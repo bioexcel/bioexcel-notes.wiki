@@ -1,5 +1,6 @@
+_[Docker](https://www.docker.com/) is a Linux container virtualization platform that is popular for distributing and running server and command line applications for cloud instances in a reproducible manner and to form a distributed **microservice architecture**._
 
-[Docker](https://www.docker.com/) is a Linux container virtualization platform.
+
 A Linux _container_ is a special kernel feature, which similar to _chroot jails_
 behave as a separate machine, but unlike Virtual Machines do not have the
 overhead of virtualization of hardware.
