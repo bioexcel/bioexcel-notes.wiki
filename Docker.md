@@ -16,11 +16,12 @@ parts of the host computer's file system mounted within the inner container.
 
 One great advantage of Docker is that it simplifies tool *installation*, as
 each Docker image is a _self-contained Linux distribution_ which don't have
-to be compatible with the host computer (beyond the kernel).
+to be compatible with the host computer (beyond the kernel), and it's easy to 
+try out a different tool or tool version without causing irreversible changes.
 
-For Windows and OS X users Docker automatically manage a virtual machine
-running the Linux containers, but Docker containers can also be deployed
-on the cloud or a local cluster, e,g. using _Docker Machine_.
+Docker runs on Linux natively; for Windows and OS X users Docker automatically 
+manage a virtual machine running the Linux containers. Docker containers can also be deployed
+on the cloud or a local cluster, e,g. using [Docker Machine](https://docs.docker.com/machine/).
 
 Docker images can be created from a `Dockerfile`, which basically lists
 the commands to run to prepare the image. Docker images can be chained together
@@ -36,5 +37,4 @@ bioinformatics software containers.
 
 Docker is not compatible with all Grid/HPC architectures - as it requires certain
 [Linux kernel features](https://docs.docker.com/engine/installation/binaries/#check-kernel-dependencies)
-and the nodes often run older distribution (e.g. Scientific Linux 6).
-Another issue is architecture - the central Docker base images assume an amd64 processor architecture - using Docker on other CPUs would require compiling all Docker images yourself - which would negate some of the advantages. (The `Dockerfile`s should still be reusable, though)
+and the nodes often run older distribution. Another potential blocker for HPC users is that central Docker base images assume an amd64 processor architecture - using Docker on other CPUs would require compiling all Docker base images yourself - which would negate some of the advantages. 
