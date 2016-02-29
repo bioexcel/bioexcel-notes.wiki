@@ -1,4 +1,4 @@
-The [Common Workflow Language](http://commonwl.org/) (CWL) is a pragmatic approach to a standardized workflow language for executing command line tools on the cloud and on local servers, with a particular focus on coordinating bioinformatics command line tools.
+The [Common Workflow Language](http://commonwl.org/) (CWL) is a pragmatic approach to a standardized workflow language for executing command line tools on the cloud and on local servers, with a particular focus on coordinating bioinformatics command line tools using [Docker](Docker).
 
 CWL is a [YAML](http://yaml.org/)-based dataflow format, describing how command line tools can be wired together in a pipeline. An example workflow: 
 
