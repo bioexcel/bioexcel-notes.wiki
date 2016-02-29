@@ -1,6 +1,4 @@
 
-## Docker
-
 [Docker](https://www.docker.com/) is a Linux container virtualization platform.
 A Linux _container_ is a special kernel feature, which similar to _chroot jails_
 behave as a separate machine, but unlike Virtual Machines do not have the
@@ -24,10 +22,10 @@ For Windows and OS X users Docker automatically manage a virtual machine
 running the Linux containers, but Docker containers can also be deployed
 on the cloud or a local cluster, e,g. using _Docker Machine_.
 
-Docker images can be created from a {{Dockerfile}}, which basically lists
+Docker images can be created from a `Dockerfile`, which basically lists
 the commands to run to prepare the image. Docker images can be chained together
 using _base images_ - for instance to build on an image with mySQL, the
-Dockerfile says {{FROM mysql}} followed by additional commands like `ADD`
+Dockerfile says `FROM mysql` followed by additional commands like `ADD`
 (to include new files) or `RUN` (to run a command within the container).
 
 Thus Docker is also an important tool for *reproducibility*, as these images
